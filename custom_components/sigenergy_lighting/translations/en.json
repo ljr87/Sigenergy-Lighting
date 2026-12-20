@@ -1,0 +1,17 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to mySigen",
+        "description": "Use a dedicated mySigen account with View and Edit access to your system.",
+        "data": {"username": "Email", "password": "Password", "region": "Region"}
+      },
+      "reauth_confirm": {
+        "title": "Reconnect to mySigen",
+        "data": {"username": "Email", "password": "Password", "region": "Region"}
+      }
+    },
+    "error": {"invalid_auth": "Authentication failed.", "cannot_connect": "Could not read the lighting configuration."},
+    "abort": {"already_configured": "This station is already configured.", "wrong_station": "This account belongs to a different station.", "reauth_successful": "Reauthentication successful."}
+  }
+}

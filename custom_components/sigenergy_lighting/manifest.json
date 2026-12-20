@@ -1,0 +1,10 @@
+{
+  "domain": "sigenergy_lighting",
+  "name": "Sigenergy Lighting",
+  "version": "0.1.0",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/ljr87/sigenergy-lighting",
+  "iot_class": "cloud_polling",
+  "requirements": ["sigenergy-cloud==0.1.9"]
+}
