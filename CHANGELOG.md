@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.1
+- Add original translucent-background SigenStor lighting icons for Home Assistant 2026.3 and newer.
+
 ## 0.2.0
 - Dynamically discover each zone's available lighting effects.
 - Native Home Assistant effect selection and single RGB colour control.

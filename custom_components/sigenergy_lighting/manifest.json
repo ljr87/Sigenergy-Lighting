@@ -1,7 +1,7 @@
 {
   "domain": "sigenergy_lighting",
   "name": "Sigenergy Lighting",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "codeowners": [],
   "config_flow": true,
   "documentation": "https://github.com/ljr87/sigenergy-lighting",
