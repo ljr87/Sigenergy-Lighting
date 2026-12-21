@@ -23,14 +23,12 @@ class LightingCoordinator(DataUpdateCoordinator):
         except Exception as exc:
             raise UpdateFailed(f"Lighting read failed ({type(exc).__name__})") from None
 
-    async def async_set_light(self, zone, on, brightness=None):
+    async def async_set_light(self, zone, on, brightness=None, *, effect=None, rgb=None):
         try:
-            state = await self.controller.set_light(zone, on, brightness)
+            state = await self.controller.set_light(zone, on, brightness, effect, rgb)
         except SigenergyCloudAuthError:
             self.config_entry.async_start_reauth(self.hass)
             raise HomeAssistantError("Sigenergy Lighting needs reauthentication") from None
         except Exception as exc:
             raise HomeAssistantError(f"Lighting command failed ({type(exc).__name__})") from None
         self.async_set_updated_data({**self.data, zone: state})
-        if state.on != on or (brightness is not None and state.brightness != brightness):
-            raise HomeAssistantError("Cloud has not confirmed the requested lighting state")
